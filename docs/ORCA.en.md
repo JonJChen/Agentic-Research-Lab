@@ -1,6 +1,6 @@
 # First Session Setup Guide (English)
 
-> Looking for Chinese? Read the [中文上手指南](ORCA.md). This guide walks you through setting up 4 role chats and completing your first opening handoff in 5–10 minutes.
+> Looking for Chinese? Read the [中文上手指南](ORCA.md). This workflow was originally built around multi-agent collaboration tools such as **Orca**—if you are new to multi-session, local-workspace agent tools, it helps to get familiar with the basics before or while following along; the core rules stay platform-agnostic and also work manually in standard chat tools. This guide walks you through setting up 4 role chats and your first opening handoff in 5–10 minutes.
 
 ## 1. Know the Layout: 4 Roles, 5 Conversation Positions
 

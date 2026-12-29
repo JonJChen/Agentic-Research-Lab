@@ -92,6 +92,8 @@ The human **Researcher** always owns boundaries, key decisions, and execution ap
 
 ## 10-Minute Quick Start
 
+> **Prerequisite Context:** This workflow was originally built around multi-agent collaboration tools such as **Orca**. If you are new to this category, it helps to take a quick look at Orca—or any multi-agent workspace supporting parallel sessions, isolated contexts, and local file collaboration—before or while setting up. The core protocol itself remains platform-agnostic and can also be run manually in other chat tools.
+
 1. **Open 5 conversation windows**: Follow the [English setup guide](docs/ORCA.en.md) to create 4 private chats (paste the matching English role prompt into each) plus 1 optional direction group.
 2. **Initialize your canonical state**: Grab the opening block from the [first-handoff card](docs/FIRST_HANDOFF.md), replace the sample topic name with yours, and let the Coordinator create a single `STATE.md` in your private folder.
 3. **Send your first research question to the Coordinator** (ready to copy):
