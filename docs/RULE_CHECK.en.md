@@ -1,0 +1,10 @@
+# Rule Check (Reasoned Walkthrough, Not an Agent or GUI Test)
+
+> Chinese version: [RULE_CHECK.md](RULE_CHECK.md). Inputs below are hypothetical scenarios used to verify the written rules, not live multi-agent sessions. The only executed code is the bundled local synthetic script documented in [EXAMPLE_RESULTS.en.md](EXAMPLE_RESULTS.en.md).
+
+1. **No authorization halts execution**: The researcher says *"Discuss only; do not run."* The Coordinator marks the plan `PENDING — do not execute`, and the worker responds `STOP: no explicit authorization; no run performed`. **Pass**: zero execution is allowed.
+2. **Scope change invalidates prior approval**: The researcher approved only the bundled script on local CPU, offline, on synthetic data. If a worker proposes adding another file or dataset, execution **stops immediately**—the old approval does not cover it. The Coordinator submits a revised plan and waits for fresh explicit approval. **Pass**: scope changes never inherit authorization.
+3. **Stale or mismatched receipts stay pending**: Canonical state is `MA-SYN-01 v1`. If Builder sends `B-MA-01 v0` and Challenger sends `V-OTHER-01 v1`, both remain `pending`. The Coordinator resends the current `MA-SYN-01 v1` snapshot and requests a fresh receipt from each correct private chat. **Pass**: neither stale versions nor wrong topics count, and old receipts are never relabeled.
+4. **Authorized run, acceptance, and version bump**: The researcher states: *"I explicitly authorize only the bundled [examples/moving_average.py](../examples/moving_average.py) on local CPU with seed `20261229`; do not access other files or network; authorization ends after this run."* The Coordinator verifies that stdout matches all four MAE/RMSE rows in [EXAMPLE_RESULTS.en.md](EXAMPLE_RESULTS.en.md), along with scope, command, baseline, and past-only slicing. Once verified, it records acceptance and limitations and bumps canonical state `v0 → v1`. Sync completes only after Builder and Challenger each return an exact-`v1` receipt from their proper session IDs.
+
+> This is a written-rules walkthrough; it did not create live team sessions or test model enforcement.

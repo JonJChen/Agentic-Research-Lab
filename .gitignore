@@ -1,0 +1,12 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+
+# Local debug logs & OS junk
+debug.log
+.DS_Store
+Thumbs.db
+
+# Local build artifacts & private research workspaces
+dist/
+research-work/

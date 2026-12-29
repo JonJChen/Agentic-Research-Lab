@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Agentic Research Lab 五步协作闭环：开题建档、对抗研讨、显式授权闸门、隔离执行与留痕、状态升版与双成员回执">
+  <defs>
+    <linearGradient id="wf-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <pattern id="wf-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#CBD5E1" opacity="0.5"/>
+    </pattern>
+    <filter id="wf-shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <marker id="wf-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#64748B"/>
+    </marker>
+    <marker id="wf-arrow-em" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#059669"/>
+    </marker>
+    <clipPath id="wf-clip">
+      <rect x="8" y="8" width="1184" height="324" rx="20"/>
+    </clipPath>
+    <style>
+      .zh { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Explicit Light Canvas -->
+  <rect x="8" y="8" width="1184" height="324" rx="20" fill="url(#wf-bg)" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g clip-path="url(#wf-clip)">
+    <rect x="8" y="8" width="1184" height="324" fill="url(#wf-dots)"/>
+  </g>
+
+  <!-- Header -->
+  <g class="zh">
+    <text x="36" y="44" font-size="19.5" font-weight="800" fill="#0F172A">五步科研协作闭环</text>
+    <rect x="884" y="23" width="280" height="28" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+    <circle cx="901" cy="37" r="4" fill="#059669"/>
+    <text x="912" y="41.5" font-size="11.5" font-weight="600" fill="#065F46">每步版本留痕 · 讨论与执行严格解耦</text>
+  </g>
+
+  <!-- STEP 1: Scope & Init -->
+  <g class="zh" transform="translate(36, 68)" filter="url(#wf-shadow)">
+    <rect x="0" y="0" width="208" height="200" rx="14" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.6"/>
+    <rect x="0" y="0" width="208" height="6" rx="3" fill="#2563EB"/>
+    <rect x="14" y="18" width="32" height="22" rx="11" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="30" y="33" class="mono" font-size="11" font-weight="700" fill="#1D4ED8" text-anchor="middle">01</text>
+
+    <!-- Icon: Document + v0 -->
+    <g transform="translate(154, 18)">
+      <rect x="0" y="0" width="38" height="38" rx="10" fill="#EFF6FF"/>
+      <rect x="11" y="9" width="16" height="20" rx="2.5" fill="none" stroke="#2563EB" stroke-width="1.8"/>
+      <line x1="15" y1="15" x2="23" y2="15" stroke="#2563EB" stroke-width="1.6"/>
+      <line x1="15" y1="20" x2="21" y2="20" stroke="#2563EB" stroke-width="1.6"/>
+    </g>
+
+    <text x="14" y="76" font-size="15" font-weight="800" fill="#0F172A">开题建档</text>
+    <text x="14" y="98" font-size="12" fill="#475569">总管建立唯一 <tspan class="mono" font-weight="700" fill="#1D4ED8">v0 STATE.md</tspan></text>
+    <text x="14" y="118" font-size="12" fill="#475569">写明问题、边界、会话标识</text>
+    <text x="14" y="138" font-size="12" fill="#475569">与可证伪标准</text>
+
+    <rect x="14" y="160" width="180" height="26" rx="7" fill="#EFF6FF"/>
+    <text x="104" y="177" font-size="11" font-weight="600" fill="#1D4ED8" text-anchor="middle">产物：v0 状态 · 暂不执行</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="246" y1="168" x2="262" y2="168" stroke="#64748B" stroke-width="2" marker-end="url(#wf-arrow)"/>
+
+  <!-- STEP 2: Adversarial Review -->
+  <g class="zh" transform="translate(266, 68)" filter="url(#wf-shadow)">
+    <rect x="0" y="0" width="208" height="200" rx="14" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.6"/>
+    <rect x="0" y="0" width="104" height="6" rx="3" fill="#D97706"/>
+    <rect x="104" y="0" width="104" height="6" rx="3" fill="#E11D48"/>
+    <rect x="14" y="18" width="32" height="22" rx="11" fill="#FFFBEB" stroke="#FDE68A"/>
+    <text x="30" y="33" class="mono" font-size="11" font-weight="700" fill="#B45309" text-anchor="middle">02</text>
+
+    <!-- Icon: Opposing arrows / debate -->
+    <g transform="translate(154, 18)">
+      <rect x="0" y="0" width="38" height="38" rx="10" fill="#FFFBEB"/>
+      <circle cx="13" cy="15" r="5" fill="#D97706"/>
+      <circle cx="25" cy="23" r="5" fill="#E11D48"/>
+      <line x1="17" y1="15" x2="26" y2="15" stroke="#D97706" stroke-width="1.6"/>
+      <line x1="12" y1="23" x2="21" y2="23" stroke="#E11D48" stroke-width="1.6"/>
+    </g>
+
+    <text x="14" y="76" font-size="15" font-weight="800" fill="#0F172A">对抗研讨</text>
+    <text x="14" y="98" font-size="12" fill="#475569">构想者提可证伪假设</text>
+    <text x="14" y="118" font-size="12" fill="#475569">验证者独立找反例与泄漏</text>
+    <text x="14" y="138" font-size="12" fill="#475569">组会收敛实验计划与边界</text>
+
+    <rect x="14" y="160" width="180" height="26" rx="7" fill="#FFF1F2"/>
+    <text x="104" y="177" font-size="11" font-weight="600" fill="#BE123C" text-anchor="middle">假设 ↔ 反例 · 复核修订</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="476" y1="168" x2="492" y2="168" stroke="#059669" stroke-width="2" marker-end="url(#wf-arrow-em)"/>
+
+  <!-- STEP 3: Explicit Auth Gate (Highlighted) -->
+  <g class="zh" transform="translate(496, 68)" filter="url(#wf-shadow)">
+    <rect x="0" y="0" width="208" height="200" rx="14" fill="#ECFDF5" stroke="#059669" stroke-width="2.2"/>
+    <rect x="0" y="0" width="208" height="6" rx="3" fill="#059669"/>
+    <rect x="14" y="18" width="32" height="22" rx="11" fill="#059669"/>
+    <text x="30" y="33" class="mono" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">03</text>
+
+    <!-- Icon: Shield Lock -->
+    <g transform="translate(154, 18)">
+      <rect x="0" y="0" width="38" height="38" rx="10" fill="#FFFFFF" stroke="#A7F3D0"/>
+      <path d="M 19,8 L 28,12 L 28,19 C 28,25 24,29 19,31 C 14,29 10,25 10,19 L 10,12 Z" fill="#059669"/>
+      <path d="M 15.5,19.5 L 18,22 L 23,16" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <text x="14" y="76" font-size="15" font-weight="800" fill="#065F46">显式授权闸门</text>
+    <text x="14" y="98" font-size="12" fill="#064E3B">研究者确认精确执行范围</text>
+    <text x="14" y="118" font-size="12" fill="#064E3B">写明命令、数据与有效期</text>
+    <text x="14" y="138" font-size="12" font-weight="700" fill="#DC2626">未经授权或沉默一律停止</text>
+
+    <rect x="14" y="160" width="180" height="26" rx="7" fill="#059669"/>
+    <text x="104" y="177" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">硬性边界：绝不默认授权</text>
+  </g>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="706" y1="168" x2="722" y2="168" stroke="#059669" stroke-width="2" marker-end="url(#wf-arrow-em)"/>
+
+  <!-- STEP 4: Isolated Execution -->
+  <g class="zh" transform="translate(726, 68)" filter="url(#wf-shadow)">
+    <rect x="0" y="0" width="208" height="200" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+    <rect x="0" y="0" width="208" height="6" rx="3" fill="#334155"/>
+    <rect x="14" y="18" width="32" height="22" rx="11" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="30" y="33" class="mono" font-size="11" font-weight="700" fill="#334155" text-anchor="middle">04</text>
+
+    <!-- Icon: Terminal -->
+    <g transform="translate(154, 18)">
+      <rect x="0" y="0" width="38" height="38" rx="10" fill="#0F172A"/>
+      <polyline points="11,14 17,19 11,24" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="19" y1="24" x2="27" y2="24" stroke="#E2E8F0" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <text x="14" y="76" font-size="15" font-weight="800" fill="#0F172A">隔离执行与留痕</text>
+    <text x="14" y="98" font-size="12" fill="#475569">临时执行者按授权范围运行</text>
+    <text x="14" y="118" font-size="12" fill="#475569">提交命令、环境与原始输出</text>
+    <text x="14" y="138" font-size="12" fill="#475569">绝不扩范围、不改 STATE.md</text>
+
+    <rect x="14" y="160" width="180" height="26" rx="7" fill="#F1F5F9"/>
+    <text x="104" y="177" font-size="11" font-weight="600" fill="#334155" text-anchor="middle">产物：原始证据与结果报告</text>
+  </g>
+
+  <!-- Arrow 4 -> 5 -->
+  <line x1="936" y1="168" x2="952" y2="168" stroke="#64748B" stroke-width="2" marker-end="url(#wf-arrow)"/>
+
+  <!-- STEP 5: Version Bump & Dual Receipts -->
+  <g class="zh" transform="translate(956, 68)" filter="url(#wf-shadow)">
+    <rect x="0" y="0" width="208" height="200" rx="14" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.6"/>
+    <rect x="0" y="0" width="208" height="6" rx="3" fill="#2563EB"/>
+    <rect x="14" y="18" width="32" height="22" rx="11" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="30" y="33" class="mono" font-size="11" font-weight="700" fill="#1D4ED8" text-anchor="middle">05</text>
+
+    <!-- Icon: Dual Check -->
+    <g transform="translate(154, 18)">
+      <rect x="0" y="0" width="38" height="38" rx="10" fill="#EFF6FF"/>
+      <path d="M 9,19 L 14,24 L 22,14" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 18,19 L 23,24 L 31,14" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <text x="14" y="76" font-size="15" font-weight="800" fill="#0F172A">状态升版与回执</text>
+    <text x="14" y="98" font-size="12" fill="#475569">总管验收通过后升版 <tspan class="mono" font-weight="700" fill="#1D4ED8">v0→v1</tspan></text>
+    <text x="14" y="118" font-size="12" fill="#475569">构想者与验证者独立回执</text>
+    <text x="14" y="138" font-size="12" fill="#475569">旧版或串题回执一律无效</text>
+
+    <rect x="14" y="160" width="180" height="26" rx="7" fill="#ECFDF5"/>
+    <text x="104" y="177" font-size="11" font-weight="600" fill="#047857" text-anchor="middle">双成员同版回执 ✓ 同步完成</text>
+  </g>
+
+  <!-- Bottom Info Strip -->
+  <g class="zh">
+    <rect x="36" y="284" width="1128" height="32" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="600" y="304.5" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">无群组或无共享文件时：可按《双语首次交接卡》将完整最新 STATE.md 快照人工粘贴至各私聊会话，同样完成版本与回执闭环。</text>
+  </g>
+</svg>
